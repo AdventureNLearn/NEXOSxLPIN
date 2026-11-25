@@ -1,6 +1,6 @@
 # NEXOSxLPIN
 
-> **Status: EXPERIMENTAL public build (v2.0.0)**  
+> **Status: EXPERIMENTAL public build (v2.0.1-experimental-mapfirst)**  
 > Local evidence desk for **training and research**.  
 > **Not** a court, clinic, newsroom CMS, crime lab, or finished production intel platform.  
 > Claim scores are **yours**. Maps and 3D are **illustrative**. UI will change.
