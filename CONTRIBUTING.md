@@ -75,3 +75,8 @@ Be precise. Prefer primary sources. Do not launder uncertainty into certainty.
 Training content is not legal advice.
 
 **America First | Truth-Seeking**
+
+## Licensing boundaries
+
+MITNC-1.0 applies only to eligible original software and documentation to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights, contributor-owned material, upstream licenses, dependencies, imported datasets and third-party notices remain unaffected. Confidential material and private personal data are excluded; existing evidence, privacy, export and educational-use safeguards remain unchanged.
+See [LICENSE-MITNC](LICENSE-MITNC) and [LICENSE](LICENSE).
