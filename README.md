@@ -8,7 +8,7 @@
 ### Figure out what is true — before the story runs away with itself.
 
 **For:** parents, neighbors, journalists, students, staffers — anyone who wants more **human agency**  
-**Channel:** `experimental` · MIT  
+**Channel:** `experimental` · MITNC-1.0 (eligible original material)  
 
 ---
 
@@ -100,6 +100,8 @@ node scripts/smoke-sme-congress.mjs
 
 ## License
 
-MIT — see [`LICENSE`](./LICENSE).
+[MITNC-1.0](LICENSE-MITNC) (LicenseRef-MITNC-1.0); retained MIT grants: [LICENSE](LICENSE).
+
+MITNC-1.0 applies only to eligible original software and documentation to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights, contributor-owned material, upstream licenses, dependencies, imported datasets and third-party notices remain unaffected. Confidential material and private personal data are excluded; existing evidence, privacy, export and educational-use safeguards remain unchanged.
 
 **America First | Truth-Seeking** · Prefer primary records · Never launder uncertainty into certainty.
