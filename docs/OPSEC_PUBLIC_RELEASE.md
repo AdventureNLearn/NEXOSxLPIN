@@ -24,7 +24,7 @@
 
 - Public statutes, agency URLs, newsroom links used as **training** cites  
 - Synthetic / generic training desks  
-- MIT source, docs that teach method  
+- Eligible source under MITNC-1.0 or retained MIT grants, docs that teach method  
 - Org name on GitHub (public identity) when used as **maintainer**, not as private PII  
 
 ---
