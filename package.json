@@ -1,6 +1,7 @@
 {
   "name": "nexos-lpin",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE-MITNC",
   "version": "2.0.0",
   "type": "module",
   "scripts": {
